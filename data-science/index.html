@@ -1,0 +1,1226 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../math-for-ml/">
+      
+      
+        <link rel="next" href="../machine-learning/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Data Science - AI & Data Science — Beginner to Advanced</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#data-science" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="AI &amp; Data Science — Beginner to Advanced" class="md-header__button md-logo" aria-label="AI & Data Science — Beginner to Advanced" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI & Data Science — Beginner to Advanced
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Data Science
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI &amp; Data Science — Beginner to Advanced" class="md-nav__button md-logo" aria-label="AI & Data Science — Beginner to Advanced" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI & Data Science — Beginner to Advanced
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../math-for-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Math for ML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-3-data-science-workflow-exploratory-data-analysis-and-data-cleaning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chapter 3: Data Science Workflow, Exploratory Data Analysis, and Data Cleaning
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machine-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ml-algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ML Algorithms
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deep-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../computer-vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nlp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NLP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../career/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Career Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/dl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="data-science">data-science<a class="headerlink" href="#data-science" title="Permanent link">&para;</a></h1>
+<h2 id="chapter-3-data-science-workflow-exploratory-data-analysis-and-data-cleaning">Chapter 3: Data Science Workflow, Exploratory Data Analysis, and Data Cleaning<a class="headerlink" href="#chapter-3-data-science-workflow-exploratory-data-analysis-and-data-cleaning" title="Permanent link">&para;</a></h2>
+<p>This chapter delves into the initial phases of a typical data science project, covering the fundamental workflow, exploratory data analysis (EDA), and data cleaning. These steps are crucial for understanding the data, identifying potential issues, and preparing it for effective modeling and analysis.  Skipping or underemphasizing these stages can lead to inaccurate conclusions, biased models, and ultimately, a failed project.</p>
+<p><strong>3.1 Data Science Workflow: A Structured Approach</strong></p>
+<p>While the specific steps may vary depending on the project, a typical data science workflow follows a cyclical process, often visualized as the CRISP-DM (Cross-Industry Standard Process for Data Mining) model or similar variations.  This provides a framework for organizing and executing data-driven projects:</p>
+<ol>
+<li>
+<p><strong>Business Understanding:</strong></p>
+<ul>
+<li><strong>Goal:</strong> Clearly define the business problem or question you're trying to solve.  This is the most crucial step.  Without a clear objective, the rest of the process is aimless.</li>
+<li><strong>Activities:</strong><ul>
+<li><strong>Stakeholder Interviews:</strong> Talk to the relevant stakeholders (business users, domain experts, etc.) to understand their needs and expectations.</li>
+<li><strong>Problem Definition:</strong> Frame the problem in a quantifiable and measurable way.  Avoid vague statements.  For example, instead of "improve customer satisfaction," define it as "increase the customer satisfaction score by 10% within the next quarter."</li>
+<li><strong>Success Metrics:</strong>  Identify key performance indicators (KPIs) that will be used to measure the success of the project. Examples include accuracy, precision, recall, revenue increase, cost reduction, etc.</li>
+<li><strong>Assumptions and Constraints:</strong>  Document any assumptions you are making (e.g., data availability, system limitations) and any constraints you are facing (e.g., budget, time, regulatory restrictions).</li>
+</ul>
+</li>
+<li><strong>Output:</strong> A well-defined problem statement, clear objectives, measurable success metrics, and a list of assumptions and constraints.</li>
+</ul>
+</li>
+<li>
+<p><strong>Data Understanding:</strong></p>
+<ul>
+<li><strong>Goal:</strong>  Gather data from various sources and develop a comprehensive understanding of its characteristics, structure, and potential limitations.</li>
+<li><strong>Activities:</strong><ul>
+<li><strong>Data Collection:</strong> Identify and collect relevant data from internal databases, external APIs, log files, spreadsheets, or other sources.</li>
+<li><strong>Data Description:</strong>  Document the data sources, data types, formats, and relationships between different datasets.</li>
+<li><strong>Data Exploration:</strong>  Perform initial data exploration to get a feel for the data and identify potential issues (e.g., missing values, outliers, inconsistencies).  This is where Exploratory Data Analysis (EDA), discussed in detail below, comes into play.</li>
+<li><strong>Data Quality Assessment:</strong>  Evaluate the data's quality by checking for completeness, accuracy, consistency, and validity.</li>
+</ul>
+</li>
+<li><strong>Output:</strong> A thorough understanding of the data's structure, content, quality, and potential limitations.  A data dictionary is often a valuable output.</li>
+</ul>
+</li>
+<li>
+<p><strong>Data Preparation (Data Cleaning &amp; Transformation):</strong></p>
+<ul>
+<li><strong>Goal:</strong>  Clean and transform the data into a format suitable for analysis and modeling. This is often the most time-consuming phase.</li>
+<li><strong>Activities:</strong><ul>
+<li><strong>Data Cleaning:</strong> Handle missing values, correct errors, remove duplicates, and address inconsistencies.</li>
+<li><strong>Data Transformation:</strong>  Convert data into appropriate formats, scale or normalize numerical features, encode categorical features, and create new features (feature engineering).</li>
+<li><strong>Data Integration:</strong>  Merge data from multiple sources into a unified dataset.</li>
+<li><strong>Data Reduction:</strong>  Reduce the size of the dataset by removing irrelevant features or aggregating data.</li>
+</ul>
+</li>
+<li><strong>Output:</strong> A clean, consistent, and well-formatted dataset ready for analysis and modeling.</li>
+</ul>
+</li>
+<li>
+<p><strong>Modeling:</strong></p>
+<ul>
+<li><strong>Goal:</strong> Select and apply appropriate statistical or machine learning models to address the business problem.</li>
+<li><strong>Activities:</strong><ul>
+<li><strong>Model Selection:</strong> Choose the appropriate model(s) based on the problem type (e.g., classification, regression, clustering), data characteristics, and performance requirements.</li>
+<li><strong>Model Training:</strong> Train the chosen model(s) on the prepared data. This involves fitting the model's parameters to the data.</li>
+<li><strong>Model Evaluation:</strong> Evaluate the performance of the trained model(s) using appropriate metrics (e.g., accuracy, precision, recall, F1-score, RMSE, R-squared).  Use techniques like cross-validation to ensure robustness.</li>
+<li><strong>Model Tuning:</strong> Fine-tune the model's hyperparameters to optimize its performance.</li>
+</ul>
+</li>
+<li><strong>Output:</strong> A trained and evaluated model ready for deployment.</li>
+</ul>
+</li>
+<li>
+<p><strong>Evaluation:</strong></p>
+<ul>
+<li><strong>Goal:</strong>  Assess the model's performance in the context of the business problem and determine if it meets the success criteria.</li>
+<li><strong>Activities:</strong><ul>
+<li><strong>Business Impact Assessment:</strong> Evaluate the potential business impact of the model's predictions.</li>
+<li><strong>Model Validation:</strong> Validate the model's performance on unseen data or in a real-world setting.</li>
+<li><strong>Stakeholder Review:</strong>  Present the model's results and findings to stakeholders for review and feedback.</li>
+<li><strong>Risk Assessment:</strong> Identify and assess potential risks associated with deploying the model.</li>
+</ul>
+</li>
+<li><strong>Output:</strong> A comprehensive evaluation report that summarizes the model's performance, business impact, risks, and recommendations.</li>
+</ul>
+</li>
+<li>
+<p><strong>Deployment:</strong></p>
+<ul>
+<li><strong>Goal:</strong> Integrate the model into the business environment and make it available for use.</li>
+<li><strong>Activities:</strong><ul>
+<li><strong>Deployment Planning:</strong> Develop a plan for deploying the model into production.</li>
+<li><strong>Model Integration:</strong> Integrate the model into the existing systems and infrastructure.</li>
+<li><strong>Monitoring and Maintenance:</strong> Continuously monitor the model's performance and maintain it over time.  Models can degrade over time as the underlying data changes (concept drift).</li>
+<li><strong>Documentation:</strong> Document the deployment process, model configuration, and monitoring procedures.</li>
+</ul>
+</li>
+<li><strong>Output:</strong> A deployed and monitored model that provides value to the business.</li>
+</ul>
+</li>
+</ol>
+<p><strong>Iteration and Refinement:</strong> The data science workflow is rarely linear. You'll often need to iterate back to previous steps to refine your approach based on new insights or challenges encountered.  For example, you might need to gather more data, revisit your data cleaning process, or try a different modeling technique.</p>
+<p><strong>3.2 Exploratory Data Analysis (EDA): Unveiling Data Insights</strong></p>
+<p>EDA is a crucial step in understanding your data. It involves using visual and statistical techniques to summarize data characteristics, discover patterns, identify anomalies, and formulate hypotheses.  EDA helps you answer questions like:</p>
+<ul>
+<li>What types of data do I have?</li>
+<li>What are the key variables?</li>
+<li>What are the relationships between variables?</li>
+<li>Are there any missing values or outliers?</li>
+<li>What are the distributions of the variables?</li>
+<li>Are there any data quality issues?</li>
+</ul>
+<p><strong>Key Techniques in EDA:</strong></p>
+<ol>
+<li>
+<p><strong>Descriptive Statistics:</strong></p>
+<ul>
+<li><strong>Measures of Central Tendency:</strong> Mean, median, mode. These provide a central value for a feature. Be aware of how outliers affect the mean.</li>
+<li><strong>Measures of Dispersion:</strong> Variance, standard deviation, range, interquartile range (IQR). These measure the spread or variability of a feature.  The IQR is robust to outliers.</li>
+<li><strong>Shape of Distribution:</strong> Skewness, kurtosis. Skewness describes the asymmetry of the distribution. Kurtosis describes the "tailedness" of the distribution.</li>
+<li><strong>Implementation (Python - Pandas):</strong>
+    <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="c1"># Assuming df is your DataFrame</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">describe</span><span class="p">())</span> <span class="c1"># Provides count, mean, std, min, max, and percentiles</span>
+
+<span class="c1"># Individual statistics</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">std</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">skew</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">kurt</span><span class="p">())</span>
+</code></pre></div></li>
+</ul>
+</li>
+<li>
+<p><strong>Data Visualization:</strong></p>
+<ul>
+<li><strong>Histograms:</strong> Show the distribution of a single numerical variable.  Helps identify skewness, modality (number of peaks), and outliers.</li>
+<li><strong>Box Plots:</strong>  Display the distribution of a numerical variable, highlighting the median, quartiles, and outliers.  Useful for comparing distributions across different groups.</li>
+<li><strong>Scatter Plots:</strong>  Show the relationship between two numerical variables.  Helps identify correlations and patterns.</li>
+<li><strong>Bar Charts:</strong>  Display the frequency or proportion of categories in a categorical variable.</li>
+<li><strong>Pie Charts:</strong>  Show the proportion of each category in a categorical variable.  (Use sparingly, as they can be difficult to interpret accurately).</li>
+<li><strong>Heatmaps:</strong>  Visualize correlation matrices or other matrix-like data.</li>
+<li><strong>Pair Plots:</strong>  Show scatter plots for all pairs of numerical variables in a dataset.  Provides a quick overview of relationships.</li>
+<li><strong>Implementation (Python - Matplotlib, Seaborn):</strong>
+    <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
+
+<span class="c1"># Histogram</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Column Name&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Frequency&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Histogram of Column Name&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="c1"># Box Plot</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">boxplot</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Boxplot of Column Name&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="c1"># Scatter Plot</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name_1&#39;</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name_2&#39;</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Column Name 1&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Column Name 2&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Scatter Plot of Column Name 1 vs Column Name 2&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="c1"># Bar Chart</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">countplot</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;categorical_column&#39;</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="c1"># Heatmap (Correlation Matrix)</span>
+<span class="n">correlation_matrix</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">corr</span><span class="p">()</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">heatmap</span><span class="p">(</span><span class="n">correlation_matrix</span><span class="p">,</span> <span class="n">annot</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;coolwarm&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="c1"># Pair Plot</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">pairplot</span><span class="p">(</span><span class="n">df</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</code></pre></div></li>
+</ul>
+</li>
+<li>
+<p><strong>Grouping and Aggregation:</strong></p>
+<ul>
+<li>Group data by one or more categorical variables and calculate summary statistics for numerical variables within each group.</li>
+<li>Helps identify trends and patterns across different groups.</li>
+<li><strong>Implementation (Python - Pandas):</strong>
+    <div class="highlight"><pre><span></span><code><span class="c1"># Group by a categorical column and calculate the mean of a numerical column</span>
+<span class="n">grouped_data</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;categorical_column&#39;</span><span class="p">)[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">grouped_data</span><span class="p">)</span>
+</code></pre></div></li>
+</ul>
+</li>
+<li>
+<p><strong>Correlation Analysis:</strong></p>
+<ul>
+<li>Calculate the correlation coefficients between numerical variables.</li>
+<li>Helps identify variables that are strongly related to each other.  Beware of correlation not implying causation.</li>
+<li><strong>Implementation (Python - Pandas):</strong>
+    <div class="highlight"><pre><span></span><code><span class="n">correlation_matrix</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">corr</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">correlation_matrix</span><span class="p">)</span>
+</code></pre></div></li>
+</ul>
+</li>
+<li>
+<p><strong>Missing Value Analysis:</strong></p>
+<ul>
+<li>Identify the number and percentage of missing values in each column.</li>
+<li>Helps determine the extent of missing data and guide decisions about how to handle it.</li>
+<li><strong>Implementation (Python - Pandas):</strong>
+    <div class="highlight"><pre><span></span><code><span class="n">missing_values</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">missing_values</span><span class="p">)</span>
+
+<span class="n">missing_percentage</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">missing_percentage</span><span class="p">)</span>
+</code></pre></div></li>
+</ul>
+</li>
+<li>
+<p><strong>Outlier Detection:</strong></p>
+<ul>
+<li>Use statistical methods (e.g., Z-score, IQR) or visualization techniques (e.g., box plots, scatter plots) to identify outliers.</li>
+<li>Outliers can significantly affect statistical analysis and machine learning models.</li>
+<li><strong>Implementation (Python - Pandas):</strong>
+    <div class="highlight"><pre><span></span><code><span class="c1"># Using IQR to detect outliers</span>
+<span class="n">Q1</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span>
+<span class="n">Q3</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.75</span><span class="p">)</span>
+<span class="n">IQR</span> <span class="o">=</span> <span class="n">Q3</span> <span class="o">-</span> <span class="n">Q1</span>
+
+<span class="n">lower_bound</span> <span class="o">=</span> <span class="n">Q1</span> <span class="o">-</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">IQR</span>
+<span class="n">upper_bound</span> <span class="o">=</span> <span class="n">Q3</span> <span class="o">+</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">IQR</span>
+
+<span class="n">outliers</span> <span class="o">=</span> <span class="n">df</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">lower_bound</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">upper_bound</span><span class="p">)]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">outliers</span><span class="p">)</span>
+</code></pre></div></li>
+</ul>
+</li>
+</ol>
+<p><strong>Tips for Effective EDA:</strong></p>
+<ul>
+<li><strong>Start with the business question:</strong>  Focus your EDA on exploring the data in relation to the problem you are trying to solve.</li>
+<li><strong>Document your findings:</strong>  Keep track of your observations, insights, and any issues you identify.</li>
+<li><strong>Use a variety of techniques:</strong>  Don't rely on just one method. Combine descriptive statistics, visualizations, and grouping techniques to gain a comprehensive understanding of the data.</li>
+<li><strong>Iterate:</strong> EDA is an iterative process. As you explore the data, you may discover new questions or hypotheses that you want to investigate.</li>
+<li><strong>Automate where possible:</strong> Use scripting (e.g., Python with Pandas and Seaborn) to automate repetitive EDA tasks.</li>
+<li><strong>Share your findings:</strong> Communicate your EDA findings to stakeholders to ensure everyone is on the same page.</li>
+</ul>
+<p><strong>3.3 Data Cleaning: Preparing Data for Analysis</strong></p>
+<p>Data cleaning is the process of identifying and correcting errors, inconsistencies, and inaccuracies in your data. It's an essential step in ensuring the quality and reliability of your analysis and modeling results.  Dirty data can lead to biased models, incorrect conclusions, and poor decision-making.</p>
+<p><strong>Common Data Cleaning Tasks:</strong></p>
+<ol>
+<li>
+<p><strong>Handling Missing Values:</strong></p>
+<ul>
+<li><strong>Deletion:</strong>  Remove rows or columns with missing values.  Use with caution, as it can lead to loss of information.  Consider deleting a column only if a very large percentage (e.g., &gt;70%) of its values are missing. Deleting rows is acceptable if the number of rows with missing values is relatively small compared to the overall dataset.</li>
+<li><strong>Imputation:</strong>  Replace missing values with estimated values.  Common imputation methods include:<ul>
+<li><strong>Mean/Median Imputation:</strong>  Replace missing values with the mean or median of the non-missing values in the column.  Suitable for numerical data. Median is more robust to outliers than the mean.</li>
+<li><strong>Mode Imputation:</strong> Replace missing values with the mode (most frequent value) of the column.  Suitable for categorical data.</li>
+<li><strong>Constant Value Imputation:</strong> Replace missing values with a specific constant value (e.g., 0, -1, "Unknown").  Use when there is a logical reason to use a specific value.</li>
+<li><strong>Regression Imputation:</strong> Use a regression model to predict the missing values based on other variables in the dataset.  More sophisticated but can introduce bias if the model is not accurate.</li>
+<li><strong>K-Nearest Neighbors (KNN) Imputation:</strong> Replace missing values with the average of the values from the k-nearest neighbors in the dataset.  Can be effective when data has local patterns.</li>
+</ul>
+</li>
+<li><strong>Create a Missing Value Indicator:</strong> Create a new binary column that indicates whether a value was originally missing.  This allows the model to potentially learn from the missingness itself.</li>
+<li><strong>Consider the Business Context:</strong> The best approach depends on the nature of the missing data and the business context.  Consult with domain experts to understand why the data is missing and how it should be handled.</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1"># Python - Pandas examples for handling missing values</span>
+
+<span class="c1"># Delete rows with any missing values</span>
+<span class="n">df_cleaned</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+
+<span class="c1"># Delete columns with more than 70% missing values</span>
+<span class="n">threshold</span> <span class="o">=</span> <span class="mf">0.7</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span>
+<span class="n">df_cleaned</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">thresh</span><span class="o">=</span><span class="n">threshold</span><span class="p">)</span>  <span class="c1">#thresh requires that many *non*-NA values to survive</span>
+
+<span class="c1"># Mean imputation</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Median imputation</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Mode imputation</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;categorical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;categorical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mode</span><span class="p">()[</span><span class="mi">0</span><span class="p">],</span> <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="c1"># mode() returns a Series, so we take the first element</span>
+
+<span class="c1"># Constant value imputation</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="s1">&#39;Unknown&#39;</span><span class="p">,</span> <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Create missing value indicator</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column_missing&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>  <span class="c1"># 1 if missing, 0 otherwise</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;numerical_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="c1"># Impute AFTER creating the indicator</span>
+</code></pre></div>
+</li>
+<li>
+<p><strong>Removing Duplicate Data:</strong></p>
+<ul>
+<li>Identify and remove duplicate rows from the dataset.</li>
+<li>Duplicates can distort statistical analysis and lead to inaccurate model training.</li>
+<li>Consider whether <em>near</em> duplicates should also be removed, based on domain knowledge (e.g., customer records with slightly different addresses that represent the same person).</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1"># Python - Pandas example for removing duplicates</span>
+
+<span class="c1"># Remove duplicate rows based on all columns</span>
+<span class="n">df_cleaned</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">()</span>
+
+<span class="c1"># Remove duplicate rows based on a specific column</span>
+<span class="n">df_cleaned</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">])</span>
+</code></pre></div>
+</li>
+<li>
+<p><strong>Correcting Data Errors:</strong></p>
+<ul>
+<li>Identify and correct errors in the data, such as typos, misspellings, incorrect values, and inconsistent formatting.</li>
+<li>Use data validation techniques to identify potential errors.</li>
+<li>Consult with domain experts to verify the accuracy of the data.</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1"># Python - Pandas examples for correcting data errors</span>
+
+<span class="c1"># Replace incorrect values (e.g., replace &#39;Male&#39; with &#39;M&#39;)</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;gender&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">({</span><span class="s1">&#39;Male&#39;</span><span class="p">:</span> <span class="s1">&#39;M&#39;</span><span class="p">,</span> <span class="s1">&#39;Female&#39;</span><span class="p">:</span> <span class="s1">&#39;F&#39;</span><span class="p">},</span> <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Convert data types (e.g., convert date column to datetime)</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;date_column&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;date_column&#39;</span><span class="p">])</span>
+
+<span class="c1"># Strip whitespace from strings</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;string_column&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;string_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+<span class="c1"># Convert to lowercase</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;string_column&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;string_column&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+</code></pre></div>
+</li>
+<li>
+<p><strong>Handling Outliers:</strong></p>
+<ul>
+<li>Outliers are extreme values that deviate significantly from the rest of the data.</li>
+<li>Outliers can distort statistical analysis and negatively impact model performance.</li>
+<li><strong>Methods for Handling Outliers:</strong><ul>
+<li><strong>Deletion:</strong> Remove outlier rows.  Use cautiously, as it can lead to loss of information.</li>
+<li><strong>Transformation:</strong> Transform the data to reduce the impact of outliers (e.g., log transformation, Winsorizing).  Log transformation can reduce skewness caused by outliers. Winsorizing replaces extreme values with less extreme values (e.g., replacing values above the 95th percentile with the 95th percentile value).</li>
+<li><strong>Imputation:</strong> Replace outliers with more reasonable values (e.g., replace them with the mean or median of the non-outlier values).</li>
+<li><strong>Treat Outliers as a Feature:</strong> Create a new binary feature that indicates whether a value is an outlier.  Allows the model to potentially learn from the outliers.</li>
+<li><strong>Use Robust Statistical Methods:</strong> Use statistical methods that are less sensitive to outliers (e.g., median instead of mean).</li>
+</ul>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1"># Python - Pandas examples for handling outliers</span>
+
+<span class="c1"># Remove outliers using IQR</span>
+<span class="n">Q1</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span>
+<span class="n">Q3</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.75</span><span class="p">)</span>
+<span class="n">IQR</span> <span class="o">=</span> <span class="n">Q3</span> <span class="o">-</span> <span class="n">Q1</span>
+<span class="n">lower_bound</span> <span class="o">=</span> <span class="n">Q1</span> <span class="o">-</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">IQR</span>
+<span class="n">upper_bound</span> <span class="o">=</span> <span class="n">Q3</span> <span class="o">+</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">IQR</span>
+<span class="n">df_cleaned</span> <span class="o">=</span> <span class="n">df</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">lower_bound</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">upper_bound</span><span class="p">)]</span>
+
+<span class="c1"># Winsorizing</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">mstats</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">mstats</span><span class="o">.</span><span class="n">winsorize</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">],</span> <span class="n">limits</span><span class="o">=</span><span class="p">[</span><span class="mf">0.05</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">])</span>  <span class="c1"># Trims the bottom and top 5%</span>
+
+<span class="c1"># Log transformation</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">])</span> <span class="c1"># Handle 0 values before logging by adding a small constant</span>
+
+<span class="c1"># Treat outliers as a feature</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name_outlier&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">lower_bound</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">upper_bound</span><span class="p">))</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+<span class="c1"># After creating the outlier indicator, decide whether to cap the column or drop the rows.</span>
+</code></pre></div>
+</li>
+<li>
+<p><strong>Data Type Conversion:</strong></p>
+<ul>
+<li>Ensure that data is stored in the correct data type (e.g., numerical, categorical, date/time).</li>
+<li>Incorrect data types can lead to errors in analysis and modeling.</li>
+<li>For example, numerical data might be stored as strings, or date values might not be recognized as dates.</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1"># Python - Pandas examples for data type conversion</span>
+
+<span class="c1"># Convert column to numeric</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_numeric</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">],</span> <span class="n">errors</span><span class="o">=</span><span class="s1">&#39;coerce&#39;</span><span class="p">)</span>  <span class="c1"># &#39;coerce&#39; will turn invalid parsing into NaN</span>
+
+<span class="c1"># Convert column to categorical</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s1">&#39;category&#39;</span><span class="p">)</span>
+
+<span class="c1"># Convert column to datetime</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">])</span>
+</code></pre></div>
+</li>
+<li>
+<p><strong>Data Standardization and Normalization:</strong></p>
+<ul>
+<li>
+<p><strong>Standardization:</strong> Scales the data so that it has a mean of 0 and a standard deviation of 1.  Useful when features have different units or scales and you want to give them equal weight.  More robust to outliers than normalization.</p>
+</li>
+<li>
+<p><strong>Normalization:</strong> Scales the data so that it falls between a specific range (e.g., 0 and 1).  Useful when features have different ranges and you want to ensure that they are all on the same scale. Sensitive to outliers.</p>
+</li>
+<li>
+<p>These techniques are often used to improve the performance of machine learning algorithms that are sensitive to feature scaling, such as gradient descent-based algorithms (e.g., linear regression, logistic regression, neural networks).  Tree-based models (e.g., decision trees, random forests) are generally not sensitive to feature scaling.</p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1"># Python - Scikit-learn examples for standardization and normalization</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.preprocessing</span><span class="w"> </span><span class="kn">import</span> <span class="n">StandardScaler</span><span class="p">,</span> <span class="n">MinMaxScaler</span>
+
+<span class="c1"># Standardization</span>
+<span class="n">scaler</span> <span class="o">=</span> <span class="n">StandardScaler</span><span class="p">()</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">scaler</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">df</span><span class="p">[[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]])</span>
+
+<span class="c1"># Normalization (MinMaxScaler)</span>
+<span class="n">min_max_scaler</span> <span class="o">=</span> <span class="n">MinMaxScaler</span><span class="p">()</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">min_max_scaler</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">df</span><span class="p">[[</span><span class="s1">&#39;column_name&#39;</span><span class="p">]])</span>
+</code></pre></div>
+</li>
+</ol>
+<p><strong>Best Practices for Data Cleaning:</strong></p>
+<ul>
+<li><strong>Document your cleaning process:</strong> Keep a detailed record of all the cleaning steps you take. This helps ensure reproducibility and makes it easier to track down errors.</li>
+<li><strong>Automate your cleaning process:</strong>  Use scripting (e.g., Python with Pandas) to automate repetitive cleaning tasks.</li>
+<li><strong>Test your cleaning process:</strong> Verify that your cleaning steps are working as expected.  Use spot checks and summary statistics to ensure that the data is clean and consistent.</li>
+<li><strong>Create a data quality report:</strong>  Document the data quality issues you identified and how you addressed them.  This helps communicate the data's limitations to stakeholders.</li>
+<li><strong>Version control your data:</strong>  Keep track of different versions of your data. This allows you to revert to a previous version if necessary.</li>
+<li><strong>Address the root cause of data quality issues:</strong>  If possible, identify and fix the underlying causes of data quality issues.  This can prevent future errors.</li>
+</ul>
+<p><strong>3.4 Conclusion:</strong></p>
+<p>The data science workflow, EDA, and data cleaning are essential steps in any data science project. By following a structured workflow, conducting thorough EDA, and carefully cleaning your data, you can ensure that your analysis and modeling results are accurate, reliable, and relevant to the business problem you are trying to solve. These steps may seem tedious, but they are fundamental to producing valuable insights and making informed decisions. Remember that the quality of your data directly impacts the quality of your results.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.expand", "navigation.sections", "navigation.instant", "toc.integrate", "content.code.copy", "content.code.select"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

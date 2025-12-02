@@ -1,0 +1,1004 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../python-basics/">
+      
+      
+        <link rel="next" href="../data-science/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Math for ML - AI & Data Science — Beginner to Advanced</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#math-for-ml" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="AI &amp; Data Science — Beginner to Advanced" class="md-header__button md-logo" aria-label="AI & Data Science — Beginner to Advanced" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI & Data Science — Beginner to Advanced
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Math for ML
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI &amp; Data Science — Beginner to Advanced" class="md-nav__button md-logo" aria-label="AI & Data Science — Beginner to Advanced" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI & Data Science — Beginner to Advanced
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Math for ML
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Math for ML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-2-mathematics-for-machine-learning-linear-algebra-calculus-and-probability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chapter 2: Mathematics for Machine Learning: Linear Algebra, Calculus, and Probability
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machine-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ml-algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ML Algorithms
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deep-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../computer-vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nlp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NLP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../career/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Career Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/dl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="math-for-ml">math-for-ml<a class="headerlink" href="#math-for-ml" title="Permanent link">&para;</a></h1>
+<h2 id="chapter-2-mathematics-for-machine-learning-linear-algebra-calculus-and-probability">Chapter 2: Mathematics for Machine Learning: Linear Algebra, Calculus, and Probability<a class="headerlink" href="#chapter-2-mathematics-for-machine-learning-linear-algebra-calculus-and-probability" title="Permanent link">&para;</a></h2>
+<p>Machine learning, at its core, is applied mathematics. To truly understand and effectively use machine learning algorithms, a solid foundation in mathematics is crucial. This chapter will cover the foundational mathematical concepts from Linear Algebra, Calculus, and Probability that are essential for understanding and implementing machine learning techniques.</p>
+<p><strong>2.1 Linear Algebra: The Foundation of Data Representation and Manipulation</strong></p>
+<p>Linear algebra is the branch of mathematics dealing with vectors, matrices, and linear transformations. It forms the backbone of many machine learning algorithms, providing the tools to represent data, perform computations efficiently, and solve complex problems.</p>
+<p><strong>2.1.1 Vectors and Scalars:</strong></p>
+<ul>
+<li><strong>Scalar:</strong> A scalar is a single numerical value, like 5, -2.3, or π.</li>
+<li>
+<p><strong>Vector:</strong> A vector is an ordered array of scalars. We represent a vector 'v' with 'n' elements as:</p>
+<p><code>v = [v₁, v₂, ..., vₙ]</code></p>
+<p>Vectors can be visualized as points in a multi-dimensional space or as directed line segments.  Vectors can be represented as column vectors or row vectors, though column vectors are often preferred.
+*   <strong>Vector Operations:</strong></p>
+<ul>
+<li><strong>Addition:</strong>  <code>v + w = [v₁ + w₁, v₂ + w₂, ..., vₙ + wₙ]</code>
+    Vectors can only be added if they have the same dimensions.</li>
+<li><strong>Scalar Multiplication:</strong> <code>c * v = [c*v₁, c*v₂, ..., c*vₙ]</code> where 'c' is a scalar.</li>
+<li>
+<p><strong>Dot Product (Inner Product):</strong> The dot product of two vectors 'v' and 'w' of the same dimension is a scalar:</p>
+<p><code>v ⋅ w = v₁w₁ + v₂w₂ + ... + vₙwₙ = Σᵢ vᵢwᵢ</code></p>
+<p>The dot product can also be expressed as:</p>
+<p><code>v ⋅ w = ||v|| ||w|| cos(θ)</code> where ||v|| and ||w|| represent the magnitude (Euclidean norm) of the vectors and θ is the angle between them.
+    *   <strong>Magnitude (Norm):</strong> The magnitude or length of a vector 'v' is calculated as:</p>
+<p><code>||v|| = √(v ⋅ v) = √(v₁² + v₂² + ... + vₙ²)</code>  (Euclidean Norm or L2-norm)
+Other norms, such as the L1-norm (Manhattan distance) and the infinity norm, are also used in machine learning.</p>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>2.1.2 Matrices:</strong></p>
+<ul>
+<li>
+<p><strong>Definition:</strong> A matrix is a rectangular array of scalars organized into rows and columns. A matrix 'A' with 'm' rows and 'n' columns is represented as:</p>
+<div class="highlight"><pre><span></span><code>A =  [ a₁₁ a₁₂ ... a₁ₙ ]
+     [ a₂₁ a₂₂ ... a₂ₙ ]
+     [ ... ... ... ... ]
+     [ aₘ₁ aₘ₂ ... aₘₙ ]
+</code></pre></div>
+<p>We denote this matrix as A ∈ ℝ^(m x n), meaning A is a matrix with 'm' rows and 'n' columns, where each element belongs to the set of real numbers (ℝ).
+*   <strong>Matrix Operations:</strong></p>
+<ul>
+<li>
+<p><strong>Addition:</strong>  Matrices A and B can be added if they have the same dimensions (m x n):</p>
+<p><code>C = A + B  =&gt;  cᵢⱼ = aᵢⱼ + bᵢⱼ</code>
+    *   <strong>Scalar Multiplication:</strong> Multiplying a matrix 'A' by a scalar 'c':</p>
+<p><code>B = c * A  =&gt;  bᵢⱼ = c * aᵢⱼ</code>
+    *   <strong>Matrix Multiplication:</strong> Matrix multiplication is more complex.  The product of matrix A (m x n) and matrix B (n x p) results in a matrix C (m x p).  For the product to be defined, the number of columns in A must equal the number of rows in B.</p>
+<p><code>C = A * B  =&gt;  cᵢⱼ = Σₖ aᵢₖ * bₖⱼ</code>  (Summation over k from 1 to n)
+    *   <strong>Transpose:</strong> The transpose of a matrix A (m x n), denoted as Aᵀ, is a matrix (n x m) where rows and columns are swapped:</p>
+<p><code>(Aᵀ)ᵢⱼ = Aⱼᵢ</code>
+    *   <strong>Identity Matrix (I):</strong> An identity matrix is a square matrix with ones on the main diagonal and zeros elsewhere. When multiplied by any matrix A (for which the multiplication is defined), it leaves A unchanged.  <code>A * I = A</code> and <code>I * A = A</code>.
+    *   <strong>Inverse:</strong>  The inverse of a square matrix A, denoted as A⁻¹, is a matrix such that A * A⁻¹ = A⁻¹ * A = I (where I is the identity matrix).  Not all matrices have an inverse; a matrix is invertible (or non-singular) if its determinant is non-zero.
+    *   <strong>Trace:</strong> The trace of a square matrix is the sum of the elements on its main diagonal:</p>
+<p><code>tr(A) = Σᵢ aᵢᵢ</code></p>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>2.1.3 Linear Transformations:</strong></p>
+<ul>
+<li>A linear transformation is a function that maps vectors from one vector space to another, while preserving vector addition and scalar multiplication.  Matrices represent linear transformations.</li>
+<li>Applying a matrix 'A' to a vector 'x' (A*x) is a linear transformation of 'x'. This transformation can rotate, scale, shear, or reflect the vector 'x'.</li>
+<li>
+<p>Eigenvalues and Eigenvectors:</p>
+<ul>
+<li>
+<p>An eigenvector 'v' of a square matrix 'A' is a non-zero vector that, when multiplied by 'A', results in a scaled version of itself. The scaling factor is called the eigenvalue 'λ'.</p>
+<p><code>A * v = λ * v</code></p>
+</li>
+<li>
+<p>Eigenvalues and eigenvectors are fundamental in understanding the behavior of linear transformations.  They reveal the directions (eigenvectors) in which the transformation only scales the vector, and the amount of scaling (eigenvalues).</p>
+</li>
+<li>Eigenvalues and eigenvectors are used in dimensionality reduction techniques like Principal Component Analysis (PCA).</li>
+</ul>
+</li>
+</ul>
+<p><strong>2.1.4 Applications of Linear Algebra in Machine Learning:</strong></p>
+<ul>
+<li><strong>Data Representation:</strong>  Datasets are often represented as matrices, where rows represent samples (e.g., data points, images) and columns represent features (e.g., pixel values, attributes).</li>
+<li><strong>Feature Extraction:</strong> Linear algebra techniques like PCA are used to extract important features from data and reduce dimensionality.</li>
+<li><strong>Solving Linear Systems:</strong> Many machine learning algorithms involve solving systems of linear equations.  Linear algebra provides tools like Gaussian elimination and matrix inversion to solve these systems.  This is critical for finding optimal weights in linear regression, support vector machines, and neural networks.</li>
+<li><strong>Image Processing:</strong> Images can be treated as matrices of pixel values.  Linear algebra operations are used for image filtering, transformations, and compression.</li>
+<li><strong>Recommender Systems:</strong> Matrix factorization techniques, based on linear algebra, are used to predict user preferences and make recommendations.</li>
+<li><strong>Natural Language Processing:</strong>  Word embeddings, which represent words as vectors, are used in NLP tasks. Linear algebra operations are performed on these vectors to analyze relationships between words.</li>
+</ul>
+<p><strong>2.2 Calculus:  Optimization and Learning</strong></p>
+<p>Calculus provides the mathematical tools to study rates of change and accumulation. It is essential for understanding how machine learning algorithms learn by optimizing their parameters.</p>
+<p><strong>2.2.1 Derivatives:</strong></p>
+<ul>
+<li><strong>Definition:</strong> The derivative of a function f(x) at a point x, denoted as f'(x) or df/dx, represents the instantaneous rate of change of the function at that point. Geometrically, it is the slope of the tangent line to the function's graph at x.</li>
+<li>
+<p><strong>Rules of Differentiation:</strong></p>
+<ul>
+<li><strong>Power Rule:</strong>  d(xⁿ)/dx = n*x^(n-1)</li>
+<li><strong>Constant Rule:</strong> d(c)/dx = 0 (where 'c' is a constant)</li>
+<li><strong>Sum/Difference Rule:</strong> d(u(x) ± v(x))/dx = du(x)/dx ± dv(x)/dx</li>
+<li><strong>Product Rule:</strong> d(u(x)v(x))/dx = u'(x)v(x) + u(x)v'(x)</li>
+<li><strong>Quotient Rule:</strong> d(u(x)/v(x))/dx = (v(x)u'(x) - u(x)v'(x)) / (v(x))²</li>
+<li><strong>Chain Rule:</strong> d(f(g(x)))/dx = f'(g(x)) * g'(x)</li>
+</ul>
+</li>
+<li>
+<p><strong>Partial Derivatives:</strong> For functions of multiple variables, partial derivatives are used to find the rate of change with respect to one variable, holding all other variables constant. The partial derivative of f(x, y) with respect to x is denoted as ∂f/∂x.</p>
+</li>
+<li>
+<p><strong>Gradient:</strong> The gradient of a function f(x₁, x₂, ..., xₙ) is a vector of its partial derivatives:</p>
+<p><code>∇f = [∂f/∂x₁, ∂f/∂x₂, ..., ∂f/∂xₙ]</code></p>
+<p>The gradient points in the direction of the steepest ascent of the function.</p>
+</li>
+</ul>
+<p><strong>2.2.2 Optimization:</strong></p>
+<ul>
+<li><strong>Finding Minima and Maxima:</strong>  The derivative is used to find local minima and maxima of a function. At a local minimum or maximum, the derivative is zero (critical points). The second derivative can be used to determine whether a critical point is a minimum (positive second derivative), maximum (negative second derivative), or saddle point (second derivative is zero).</li>
+<li>
+<p><strong>Gradient Descent:</strong> Gradient descent is an iterative optimization algorithm used to find the minimum of a function.  It starts with an initial guess for the parameters and repeatedly updates the parameters in the opposite direction of the gradient, with a step size controlled by the learning rate (α):</p>
+<p><code>x_(t+1) = x_t - α * ∇f(x_t)</code></p>
+<p>where x_t is the parameter vector at iteration t.  Variants of gradient descent, such as stochastic gradient descent (SGD) and mini-batch gradient descent, are widely used in training machine learning models.
+*   <strong>Cost Functions:</strong> In machine learning, a cost function (or loss function) measures the difference between the predicted output of a model and the actual output. The goal of training a model is to minimize the cost function by adjusting the model's parameters.  Common cost functions include:</p>
+<ul>
+<li><strong>Mean Squared Error (MSE):</strong>  Used for regression problems.  Measures the average squared difference between predicted and actual values.</li>
+<li><strong>Cross-Entropy Loss:</strong> Used for classification problems.  Measures the difference between the predicted probability distribution and the true probability distribution.</li>
+</ul>
+</li>
+</ul>
+<p><strong>2.2.3 Applications of Calculus in Machine Learning:</strong></p>
+<ul>
+<li><strong>Training Neural Networks:</strong>  Backpropagation, the algorithm used to train neural networks, relies heavily on calculus. It uses the chain rule to calculate the gradients of the cost function with respect to the network's weights, which are then used to update the weights via gradient descent.</li>
+<li><strong>Regression Problems:</strong>  Calculus is used to find the optimal coefficients in linear regression models by minimizing the sum of squared errors.</li>
+<li><strong>Support Vector Machines (SVMs):</strong>  Calculus is used to find the optimal hyperplane that separates data points into different classes.</li>
+<li><strong>Dimensionality Reduction:</strong> Techniques like Principal Component Analysis (PCA) involve finding the eigenvectors of a covariance matrix, which requires calculus.</li>
+<li><strong>Understanding the Behavior of Algorithms:</strong> Calculus can be used to analyze the convergence properties of machine learning algorithms and to understand how they behave under different conditions.</li>
+</ul>
+<p><strong>2.3 Probability: Quantifying Uncertainty and Making Predictions</strong></p>
+<p>Probability theory provides the framework for reasoning about uncertainty and making predictions based on incomplete information. It is fundamental to many machine learning algorithms, especially those that deal with classification, generative modeling, and reinforcement learning.</p>
+<p><strong>2.3.1 Basic Concepts:</strong></p>
+<ul>
+<li><strong>Probability:</strong> The probability of an event A, denoted as P(A), is a number between 0 and 1 that represents the likelihood of that event occurring.  A probability of 0 indicates that the event is impossible, while a probability of 1 indicates that the event is certain.</li>
+<li><strong>Random Variable:</strong> A random variable is a variable whose value is a numerical outcome of a random phenomenon.  Random variables can be discrete (e.g., the number of heads in three coin flips) or continuous (e.g., a person's height).</li>
+<li>
+<p><strong>Probability Distribution:</strong> A probability distribution describes the probabilities of different outcomes for a random variable.</p>
+<ul>
+<li><strong>Probability Mass Function (PMF):</strong>  For discrete random variables, the PMF gives the probability that the variable is exactly equal to some value.</li>
+<li><strong>Probability Density Function (PDF):</strong> For continuous random variables, the PDF describes the relative likelihood of the variable taking on a given value. The area under the PDF over an interval represents the probability of the variable falling within that interval.</li>
+<li><strong>Expected Value (Mean):</strong> The expected value of a random variable is the average value we would expect to observe if we sampled the variable many times. For a discrete random variable X:</li>
+</ul>
+<p><code>E[X] = Σ x * P(X = x)</code> (Summation over all possible values of x)</p>
+<p>For a continuous random variable X:</p>
+<p><code>E[X] = ∫ x * f(x) dx</code> (Integral over all possible values of x, where f(x) is the PDF)
+*   <strong>Variance:</strong> The variance measures the spread or dispersion of a random variable around its expected value:</p>
+<p><code>Var(X) = E[(X - E[X])²] = E[X²] - (E[X])²</code>
+*   <strong>Standard Deviation:</strong> The standard deviation is the square root of the variance and provides a measure of spread in the same units as the random variable.</p>
+<p><code>σ = √Var(X)</code></p>
+</li>
+</ul>
+<p><strong>2.3.2 Key Probability Distributions:</strong></p>
+<ul>
+<li><strong>Bernoulli Distribution:</strong> Models the probability of success (1) or failure (0) of a single trial.  It has a single parameter, 'p', which represents the probability of success.</li>
+<li><strong>Binomial Distribution:</strong> Models the number of successes in a fixed number of independent Bernoulli trials. It has two parameters: 'n' (the number of trials) and 'p' (the probability of success in each trial).</li>
+<li><strong>Categorical Distribution (Multinoulli Distribution):</strong>  A generalization of the Bernoulli distribution to multiple categories.</li>
+<li><strong>Gaussian Distribution (Normal Distribution):</strong> A continuous probability distribution characterized by its bell-shaped curve. It is defined by two parameters: the mean (μ) and the standard deviation (σ). It is ubiquitous in statistics and machine learning due to the Central Limit Theorem.</li>
+<li><strong>Uniform Distribution:</strong>  Assigns equal probability to all values within a given interval.</li>
+<li><strong>Exponential Distribution:</strong> Models the time until an event occurs in a Poisson process (events occurring independently and at a constant average rate).</li>
+</ul>
+<p><strong>2.3.3 Conditional Probability and Bayes' Theorem:</strong></p>
+<ul>
+<li>
+<p><strong>Conditional Probability:</strong> The probability of an event A occurring given that event B has already occurred is denoted as P(A|B) and calculated as:</p>
+<p><code>P(A|B) = P(A ∩ B) / P(B)</code>  (provided P(B) &gt; 0)</p>
+<p>where P(A ∩ B) is the probability of both A and B occurring.
+*   <strong>Independence:</strong> Two events A and B are independent if the occurrence of one does not affect the probability of the other:</p>
+<p><code>P(A|B) = P(A)</code> and <code>P(B|A) = P(B)</code>  which implies <code>P(A ∩ B) = P(A)P(B)</code>
+*   <strong>Bayes' Theorem:</strong> Bayes' Theorem relates the conditional probabilities of two events and is a fundamental concept in Bayesian statistics:</p>
+<p><code>P(A|B) = [P(B|A) * P(A)] / P(B)</code></p>
+<ul>
+<li>P(A|B): Posterior probability (probability of A given B)</li>
+<li>P(B|A): Likelihood (probability of B given A)</li>
+<li>P(A): Prior probability (probability of A before observing B)</li>
+<li>P(B): Marginal probability of B (evidence)</li>
+</ul>
+</li>
+</ul>
+<p><strong>2.3.4 Applications of Probability in Machine Learning:</strong></p>
+<ul>
+<li><strong>Classification:</strong> Algorithms like Naive Bayes and logistic regression use probability to classify data points into different categories.</li>
+<li><strong>Generative Models:</strong> Models like Variational Autoencoders (VAEs) and Generative Adversarial Networks (GANs) use probability distributions to generate new data samples that resemble the training data.</li>
+<li><strong>Bayesian Inference:</strong> Bayesian methods use Bayes' Theorem to update our beliefs about parameters of a model based on observed data. This allows for incorporating prior knowledge and quantifying uncertainty in the model's predictions.</li>
+<li><strong>Reinforcement Learning:</strong> Markov Decision Processes (MDPs) are a probabilistic framework for modeling sequential decision-making problems.  Reinforcement learning algorithms aim to find optimal policies for interacting with an environment modeled as an MDP.</li>
+<li><strong>Model Evaluation:</strong> Probability is used to evaluate the performance of machine learning models using metrics like precision, recall, F1-score, and Area Under the ROC Curve (AUC).</li>
+<li><strong>Handling Missing Data:</strong> Probabilistic methods can be used to impute missing values in datasets by estimating the probability distribution of the missing values based on the observed data.</li>
+<li><strong>Uncertainty Quantification:</strong> Probability allows us to quantify the uncertainty associated with predictions made by machine learning models. This is particularly important in applications where it is crucial to know the confidence of the model's predictions.</li>
+</ul>
+<p><strong>2.4 Conclusion:</strong></p>
+<p>A strong understanding of linear algebra, calculus, and probability is essential for anyone seeking to delve deeper into the world of machine learning.  This chapter has provided a foundation of the key concepts and applications of these mathematical fields in the context of machine learning. While this chapter covers the fundamental concepts, further exploration of each area is highly recommended to gain a more complete understanding and apply these tools effectively in solving real-world machine learning problems. As you continue your learning journey, remember to practice applying these concepts through coding exercises and by working on machine learning projects.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.expand", "navigation.sections", "navigation.instant", "toc.integrate", "content.code.copy", "content.code.select"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>
