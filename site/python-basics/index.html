@@ -1,0 +1,919 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../introduction/">
+      
+      
+        <link rel="next" href="../math-for-ml/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Python Basics - AI & Data Science — Beginner to Advanced</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#python-basics" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="AI &amp; Data Science — Beginner to Advanced" class="md-header__button md-logo" aria-label="AI & Data Science — Beginner to Advanced" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI & Data Science — Beginner to Advanced
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Python Basics
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI &amp; Data Science — Beginner to Advanced" class="md-nav__button md-logo" aria-label="AI & Data Science — Beginner to Advanced" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI & Data Science — Beginner to Advanced
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python Basics
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-1-introduction-to-python-for-data-science" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chapter 1: Introduction to Python for Data Science
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../math-for-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Math for ML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machine-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ml-algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ML Algorithms
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deep-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../computer-vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nlp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NLP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../career/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Career Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/dl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advanced/ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="python-basics">python-basics<a class="headerlink" href="#python-basics" title="Permanent link">&para;</a></h1>
+<h2 id="chapter-1-introduction-to-python-for-data-science">Chapter 1: Introduction to Python for Data Science<a class="headerlink" href="#chapter-1-introduction-to-python-for-data-science" title="Permanent link">&para;</a></h2>
+<p>Welcome to the exciting world of data science! This chapter serves as your friendly guide to understanding why Python is such a popular and powerful tool in this field and will lay the foundation for your journey. We'll cover the basics of data science, explain why Python is a great choice for beginners, and get you set up with a suitable Python environment.</p>
+<p><strong>1.1 What is Data Science?</strong></p>
+<p>Data science is a multidisciplinary field that uses scientific methods, processes, algorithms, and systems to extract knowledge and insights from structured and unstructured data.  Think of it as a detective trying to solve a mystery, but instead of clues at a crime scene, the detective uses data points to uncover patterns, trends, and relationships.</p>
+<p>Here are some key aspects of data science:</p>
+<ul>
+<li><strong>Data Collection:</strong> Gathering data from various sources (databases, websites, sensors, etc.).</li>
+<li><strong>Data Cleaning and Preprocessing:</strong> Transforming raw data into a usable format by handling missing values, removing inconsistencies, and correcting errors.</li>
+<li><strong>Data Analysis:</strong> Exploring and analyzing the data to identify patterns, correlations, and trends.</li>
+<li><strong>Data Visualization:</strong> Representing data visually through charts, graphs, and maps to communicate findings effectively.</li>
+<li><strong>Machine Learning:</strong> Using algorithms to learn from data and make predictions or decisions without explicit programming.</li>
+<li><strong>Communication and Storytelling:</strong> Explaining the findings and insights to stakeholders in a clear and concise manner.</li>
+</ul>
+<p><strong>1.2 Why Python for Data Science?</strong></p>
+<p>Python has emerged as the dominant language in data science for several compelling reasons:</p>
+<ul>
+<li><strong>Ease of Learning:</strong> Python's syntax is clear, concise, and easy to read, making it an excellent choice for beginners.  It reads almost like plain English!</li>
+<li><strong>Extensive Libraries:</strong> Python boasts a rich ecosystem of powerful libraries specifically designed for data science, providing tools for everything from data manipulation to machine learning.  We'll explore some of these in detail later.</li>
+<li><strong>Large and Active Community:</strong> A massive and supportive online community ensures that you can easily find help, tutorials, and resources when you encounter challenges.  There are forums, blogs, and online courses dedicated to Python for data science.</li>
+<li><strong>Cross-Platform Compatibility:</strong> Python runs seamlessly on various operating systems (Windows, macOS, Linux), providing flexibility and portability.</li>
+<li><strong>Versatility:</strong>  Python is not limited to data science. You can use it for web development, scripting, automation, and more, making it a valuable skill to have.</li>
+<li><strong>Open Source:</strong> Python is free to use and distribute, reducing costs and promoting collaboration.</li>
+</ul>
+<p><strong>1.3 Essential Python Libraries for Data Science</strong></p>
+<p>Let's take a sneak peek at some of the most commonly used Python libraries in data science:</p>
+<ul>
+<li><strong>NumPy:</strong> The foundation for numerical computing in Python. Provides powerful array objects and mathematical functions.  Think of it as the spreadsheet powerhouse of Python.</li>
+<li><strong>Pandas:</strong>  A library for data manipulation and analysis.  It offers data structures like DataFrames (similar to tables) that make it easy to clean, transform, and analyze data.</li>
+<li><strong>Matplotlib:</strong>  A versatile plotting library for creating static, interactive, and animated visualizations in Python.  Think of it as your tool for creating beautiful charts and graphs.</li>
+<li><strong>Seaborn:</strong> Built on top of Matplotlib, Seaborn provides a higher-level interface for creating aesthetically pleasing and informative statistical graphics.</li>
+<li><strong>Scikit-learn:</strong>  A comprehensive library for machine learning, offering a wide range of algorithms for classification, regression, clustering, and more.  This is your toolbox for building predictive models.</li>
+</ul>
+<p>We will delve into each of these libraries in more detail in subsequent chapters.</p>
+<p><strong>1.4 Setting Up Your Python Environment</strong></p>
+<p>Before we can start writing Python code for data science, we need to set up a suitable environment.  Here are two popular options:</p>
+<ul>
+<li>
+<p><strong>Anaconda Distribution:</strong> This is the recommended approach for beginners. Anaconda is a free and open-source distribution of Python that includes all the essential data science libraries (NumPy, Pandas, Matplotlib, Scikit-learn, etc.) and a package manager (conda) for managing your environment.</p>
+<ul>
+<li>
+<p><strong>Installation:</strong></p>
+<ol>
+<li>Download the Anaconda installer from the official website: <a href="https://www.anaconda.com/products/distribution">https://www.anaconda.com/products/distribution</a></li>
+<li>Choose the Python 3.x version.</li>
+<li>Follow the installation instructions for your operating system.</li>
+</ol>
+</li>
+<li>
+<p><strong>Using Anaconda Navigator:</strong>  Anaconda Navigator provides a graphical user interface (GUI) for managing your environment and launching applications like Jupyter Notebook and Spyder.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Python with pip (Package Installer for Python):</strong>  If you already have Python installed, you can use <code>pip</code> to install the necessary data science libraries.</p>
+<ul>
+<li>
+<p><strong>Installation:</strong>  Ensure you have Python 3.x installed. You can download it from <a href="https://www.python.org/downloads/">https://www.python.org/downloads/</a>. <code>pip</code> usually comes bundled with Python.</p>
+</li>
+<li>
+<p><strong>Installing Libraries:</strong>  Open your command prompt or terminal and use <code>pip</code> to install the required libraries:</p>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>numpy<span class="w"> </span>pandas<span class="w"> </span>matplotlib<span class="w"> </span>seaborn<span class="w"> </span>scikit-learn
+</code></pre></div>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>1.5 Integrated Development Environment (IDE) or Notebook?</strong></p>
+<p>You'll need a place to write and run your Python code.  Here are two common options:</p>
+<ul>
+<li>
+<p><strong>Jupyter Notebook:</strong> A web-based interactive computing environment that allows you to create and share documents containing live code, equations, visualizations, and explanatory text.  Jupyter Notebooks are ideal for exploration, experimentation, and documenting your data science projects.  You can launch Jupyter Notebook from Anaconda Navigator or by typing <code>jupyter notebook</code> in your command prompt/terminal.</p>
+</li>
+<li>
+<p><strong>Integrated Development Environment (IDE):</strong>  A more comprehensive software application that provides a wide range of tools for software development, including code editing, debugging, and project management.  Popular IDEs for Python include:</p>
+<ul>
+<li><strong>Spyder:</strong>  Comes bundled with Anaconda and offers a MATLAB-like interface.</li>
+<li><strong>Visual Studio Code (VS Code):</strong> A lightweight and highly customizable code editor with excellent Python support.  You'll need to install the Python extension.</li>
+<li><strong>PyCharm:</strong>  A dedicated Python IDE with advanced features for code analysis, debugging, and refactoring.</li>
+</ul>
+</li>
+</ul>
+<p>For beginners, Jupyter Notebook is often the preferred choice due to its interactive nature and ease of use.  However, feel free to experiment with different IDEs to find the one that suits your workflow.</p>
+<p><strong>1.6 Your First Python Code: "Hello, Data Science!"</strong></p>
+<p>Let's write a simple Python program to make sure everything is set up correctly.</p>
+<ol>
+<li><strong>Open Jupyter Notebook:</strong> Launch Jupyter Notebook from Anaconda Navigator or your command prompt/terminal.</li>
+<li><strong>Create a New Notebook:</strong> In the Jupyter Notebook interface, click on "New" and select "Python 3" (or whatever Python version you installed).  This will create a new notebook with a single cell.</li>
+<li>
+<p><strong>Enter the Code:</strong> Type the following code into the cell:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, Data Science!&quot;</span><span class="p">)</span>
+</code></pre></div>
+</li>
+<li>
+<p><strong>Run the Code:</strong> Press <code>Shift + Enter</code> to execute the cell. You should see the output "Hello, Data Science!" below the cell.</p>
+</li>
+</ol>
+<p>Congratulations! You have successfully run your first Python code for data science.</p>
+<p><strong>1.7 Chapter Summary</strong></p>
+<p>In this chapter, we've covered the basics of data science, explored why Python is a great choice for beginners, and set up our Python environment with Anaconda and Jupyter Notebook. You are now ready to dive deeper into the fundamentals of Python programming and explore the powerful data science libraries that will empower you to analyze, visualize, and model data. In the next chapter, we'll cover Python fundamentals necessary for data science.</p>
+<p><strong>1.8 Practice Exercises</strong></p>
+<ol>
+<li>Install Anaconda Distribution on your computer (if you haven't already).</li>
+<li>Launch Jupyter Notebook from Anaconda Navigator.</li>
+<li>Create a new Jupyter Notebook and try printing different messages.</li>
+<li>Experiment with different IDEs like Spyder or VS Code. Which one do you prefer and why?</li>
+<li>Research and briefly describe one other Python library that is useful in data science but not mentioned in this chapter (e.g., TensorFlow, PyTorch).</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.expand", "navigation.sections", "navigation.instant", "toc.integrate", "content.code.copy", "content.code.select"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

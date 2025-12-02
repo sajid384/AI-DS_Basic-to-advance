@@ -1,0 +1,40 @@
+site_name: AI & Data Science — Beginner to Advanced
+theme:
+  name: material
+  features:
+    - navigation.expand
+    - navigation.sections
+    - navigation.instant
+    - toc.integrate
+    - content.code.copy
+    - content.code.select
+
+nav:
+  - Home: index.md
+  - Introduction: introduction.md
+  - Python Basics: python-basics.md
+  - Math for ML: math-for-ml.md
+  - Data Science: data-science.md
+  - Machine Learning: machine-learning.md
+  - ML Algorithms: ml-algorithms.md
+  - Deep Learning: deep-learning.md
+  - Computer Vision: computer-vision.md
+  - NLP: nlp.md
+  - Deployment: deployment.md
+  - Career Guide: career/index.md
+  - Projects: projects.md
+  - Advanced: advanced.md
+  - AI: advanced/ai.md
+  - DS: advanced/ds.md
+  - DL: advanced/dl.md
+  - ML: advanced/ml.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - codehilite
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed
+  - pymdownx.highlight
